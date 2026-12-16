@@ -3117,8 +3117,7 @@
     "controls": "controls_zP64Qk",
     "dragHandle": "dragHandle_zP64Qk",
     "floatingMount": "floatingMount_zP64Qk",
-    "floatingPlayer": "floatingPlayer_zP64Qk",
-    "close": "close_zP64Qk"
+    "floatingPlayer": "floatingPlayer_zP64Qk"
   },
   "133281": {
     "tab": "tab_ve0N80",
@@ -3732,6 +3731,7 @@
     "borderRadius": "borderRadius_69M0s9",
     "hidden": "hidden_69M0s9",
     "resizeHandle": "resizeHandle_69M0s9",
+    "resizeHandleBelowToolbar": "resizeHandleBelowToolbar_69M0s9",
     "resizeHandleTopRight": "resizeHandleTopRight_69M0s9",
     "resizeHandleTopLeft": "resizeHandleTopLeft_69M0s9",
     "resizeHandleBottomRight": "resizeHandleBottomRight_69M0s9",
@@ -4425,6 +4425,7 @@
   },
   "178630": {
     "frame": "frame_vwokdZ",
+    "spinner": "spinner_vwokdZ",
     "frameEnter": "frameEnter_vwokdZ",
     "frameHidden": "frameHidden_vwokdZ",
     "frameContent": "frameContent_vwokdZ",
@@ -10868,6 +10869,16 @@
   "430626": {
     "editableContent": "editableContent_RO4d_P"
   },
+  "430775": {
+    "composer": "composer_aUm9qh",
+    "gradient": "gradient_aUm9qh",
+    "topBar": "topBar_aUm9qh",
+    "scroller": "scroller_aUm9qh",
+    "content": "content_aUm9qh",
+    "header": "header_aUm9qh",
+    "title": "title_aUm9qh",
+    "description": "description_aUm9qh description_08xPzs"
+  },
   "430815": {
     "wrapper": "wrapper_RcIw1d",
     "innerWrapper": "innerWrapper_RcIw1d",
@@ -14066,6 +14077,8 @@
     "canvasFullBleed": "canvasFullBleed_ajKoHp",
     "canvasGround": "canvasGround_ajKoHp",
     "canvasGrid": "canvasGrid_ajKoHp",
+    "canvasLoader": "canvasLoader_ajKoHp",
+    "canvasGridRipple": "canvasGridRipple_ajKoHp",
     "canvasBody": "canvasBody_ajKoHp",
     "channelViewPreview": "channelViewPreview_ajKoHp",
     "agentChatPanel": "agentChatPanel_ajKoHp",
@@ -15066,6 +15079,7 @@
     "noResults": "noResults_QkVRhi",
     "scroller": "scroller_QkVRhi",
     "section": "section_QkVRhi",
+    "sectionAboveNitro": "sectionAboveNitro_QkVRhi",
     "header": "header_QkVRhi",
     "emojiGrid": "emojiGrid_QkVRhi",
     "emojiItem": "emojiItem_QkVRhi",
@@ -15076,8 +15090,14 @@
     "gifTile": "gifTile_QkVRhi",
     "nitroBleed": "nitroBleed_QkVRhi",
     "nitroSubsectionContent": "nitroSubsectionContent_QkVRhi",
-    "nitroHeader": "nitroHeader_QkVRhi",
-    "nitroGlowUnder": "nitroGlowUnder_QkVRhi"
+    "headerEmphasized": "headerEmphasized_QkVRhi",
+    "nitroResults": "nitroResults_QkVRhi",
+    "nitroHeaderPinned": "nitroHeaderPinned_QkVRhi",
+    "nitroGlowUnder": "nitroGlowUnder_QkVRhi",
+    "revealClosing": "revealClosing_QkVRhi",
+    "revealOpening": "revealOpening_QkVRhi",
+    "nitroGlowOpening": "nitroGlowOpening_QkVRhi",
+    "nitroGlowClosing": "nitroGlowClosing_QkVRhi"
   },
   "581244": {
     "container": "container_dolXFt",
@@ -18691,12 +18711,8 @@
     "window": "window_SX_Cl2",
     "hovered": "hovered_SX_Cl2",
     "card": "card_SX_Cl2",
-    "toolbarClip": "toolbarClip_SX_Cl2",
-    "toolbar": "toolbar_SX_Cl2",
-    "snapping": "snapping_SX_Cl2",
     "guildIcon": "guildIcon_SX_Cl2",
     "appName": "appName_SX_Cl2",
-    "toolbarButtons": "toolbarButtons_SX_Cl2",
     "preview": "preview_SX_Cl2",
     "interactive": "interactive_SX_Cl2",
     "frameLens": "frameLens_SX_Cl2",
@@ -20824,10 +20840,11 @@
   },
   "798556": {
     "root": "root_nqOk3N",
-    "background": "background_nqOk3N",
     "content": "content_nqOk3N",
     "tips": "tips_nqOk3N",
+    "leaving": "leaving_nqOk3N",
     "entering": "entering_nqOk3N",
+    "planEntering": "planEntering_nqOk3N",
     "planIcon": "planIcon_nqOk3N",
     "eyebrow": "eyebrow_nqOk3N",
     "stack": "stack_nqOk3N",
@@ -21424,6 +21441,11 @@
   },
   "817921": {
     "tips": "tips_w6Z3F0"
+  },
+  "817960": {
+    "clip": "clip_pd8XEK",
+    "toolbar": "toolbar_pd8XEK",
+    "buttons": "buttons_pd8XEK"
   },
   "818168": {
     "stripe": "stripe_0CGjXu"
@@ -24254,10 +24276,6 @@
     "taskRewardSwap": "taskRewardSwap_fGm_vh",
     "taskRewardAmount": "taskRewardAmount_fGm_vh",
     "taskRewardCompleted": "taskRewardCompleted_fGm_vh"
-  },
-  "927066": {
-    "canvas": "canvas_7ToJdL",
-    "fallback": "fallback_7ToJdL"
   },
   "928213": {
     "contentContainer": "contentContainer_Q7Cp1t",
