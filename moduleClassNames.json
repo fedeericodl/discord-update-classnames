@@ -3984,12 +3984,6 @@
     "progressCircleRing": "progressCircleRing_Qvb6Lo",
     "glow": "glow_Qvb6Lo"
   },
-  "163513": {
-    "content": "content_zK9f9L",
-    "card": "card_zK9f9L",
-    "terms": "terms_zK9f9L",
-    "termBody": "termBody_zK9f9L"
-  },
   "163897": {
     "cards": "cards_Ff_24N",
     "card": "card_Ff_24N",
@@ -12462,6 +12456,21 @@
     "bioTextArea": "bioTextArea_agtm70",
     "bioTextAreaContainer": "bioTextAreaContainer_agtm70"
   },
+  "486720": {
+    "section": "section_thjc4W",
+    "header": "header_thjc4W",
+    "status": "status_thjc4W",
+    "statusMessage": "statusMessage_thjc4W",
+    "searchAction": "searchAction_thjc4W",
+    "summary": "summary_thjc4W",
+    "matches": "matches_thjc4W",
+    "match": "match_thjc4W",
+    "avatar": "avatar_thjc4W",
+    "identity": "identity_thjc4W",
+    "discordIdentity": "discordIdentity_thjc4W",
+    "steamIdentity": "steamIdentity_thjc4W",
+    "action": "action_thjc4W"
+  },
   "486863": {
     "placeholderFill": "placeholderFill_yL2nEB"
   },
@@ -18591,6 +18600,23 @@
     "subscriptionsContainer": "subscriptionsContainer_w3PABY",
     "title": "title_w3PABY"
   },
+  "708225": {
+    "frame": "frame_R7QFNr",
+    "close": "close_R7QFNr",
+    "notice": "notice_R7QFNr",
+    "stage": "stage_R7QFNr",
+    "target": "target_R7QFNr",
+    "sidebar": "sidebar_R7QFNr",
+    "scroller": "scroller_R7QFNr",
+    "details": "details_R7QFNr",
+    "includes": "includes_R7QFNr",
+    "icon": "icon_R7QFNr",
+    "description": "description_R7QFNr",
+    "rows": "rows_R7QFNr",
+    "row": "row_R7QFNr",
+    "creator": "creator_R7QFNr",
+    "hint": "hint_R7QFNr"
+  },
   "709327": {
     "loading": "loading_2kO-Fc"
   },
@@ -24069,13 +24095,6 @@
     "mediaBarWrapperVolume": "mediaBarWrapperVolume_s1cr3c",
     "mediaBarProgress": "mediaBarProgress_s1cr3c fakeEdges_s1cr3c"
   },
-  "913879": {
-    "connectContent": "connectContent_WKl-tc",
-    "closeButton": "closeButton_WKl-tc",
-    "connectUrlRow": "connectUrlRow_WKl-tc",
-    "connectUrlField": "connectUrlField_WKl-tc",
-    "connectActions": "connectActions_WKl-tc"
-  },
   "914589": {
     "welcomeMessageContainer": "welcomeMessageContainer_V0jlC3",
     "avatar": "avatar_V0jlC3",
@@ -24856,6 +24875,7 @@
   },
   "948111": {
     "collection": "collection_pz5eUz",
+    "noBackground": "noBackground_pz5eUz container_94s6cv",
     "body": "body_pz5eUz",
     "logo": "logo_pz5eUz",
     "supplemental": "supplemental_pz5eUz",
@@ -25791,8 +25811,7 @@
   },
   "981006": {
     "container": "container_p5e8gn",
-    "applicationIcon": "applicationIcon_p5e8gn",
-    "applicationIconPlaceholder": "applicationIconPlaceholder_p5e8gn"
+    "applicationIcon": "applicationIcon_p5e8gn"
   },
   "981033": {
     "clickZone": "clickZone_BDrUP9",
