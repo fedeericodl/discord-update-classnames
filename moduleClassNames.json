@@ -9223,7 +9223,6 @@
     "scroller": "scroller_9onezO",
     "hasToolbar": "hasToolbar_9onezO",
     "widget": "widget_9onezO",
-    "editingHeader": "editingHeader_9onezO",
     "ukTeenDisclaimer": "ukTeenDisclaimer_9onezO"
   },
   "366454": {
@@ -10961,7 +10960,10 @@
     "container": "container_OlkxSE",
     "arrow": "arrow_OlkxSE",
     "icon": "icon_OlkxSE",
-    "text": "text_OlkxSE"
+    "steamIcon": "steamIcon_OlkxSE",
+    "text": "text_OlkxSE",
+    "steamEntry": "steamEntry_OlkxSE",
+    "steamGrid": "steamGrid_OlkxSE"
   },
   "432551": {
     "rowContainer": "rowContainer_QFvip1"
@@ -12464,22 +12466,30 @@
     "bioTextAreaContainer": "bioTextAreaContainer_agtm70"
   },
   "486720": {
-    "section": "section_thjc4W",
-    "header": "header_thjc4W",
-    "connectHeader": "connectHeader_thjc4W header_thjc4W",
-    "status": "status_thjc4W",
-    "statusMessage": "statusMessage_thjc4W",
-    "searchAction": "searchAction_thjc4W",
-    "connectAction": "connectAction_thjc4W searchAction_thjc4W",
-    "syncOption": "syncOption_thjc4W",
-    "summary": "summary_thjc4W",
+    "hero": "hero_thjc4W",
+    "eclipse": "eclipse_thjc4W",
+    "discordMark": "discordMark_thjc4W",
+    "steamMask": "steamMask_thjc4W",
+    "steamMark": "steamMark_thjc4W",
+    "steamMarkIcon": "steamMarkIcon_thjc4W",
+    "options": "options_thjc4W",
+    "state": "state_thjc4W",
+    "compactState": "compactState_thjc4W",
+    "stateIcon": "stateIcon_thjc4W",
+    "stateDetails": "stateDetails_thjc4W",
     "matches": "matches_thjc4W",
     "match": "match_thjc4W",
-    "avatar": "avatar_thjc4W",
     "identity": "identity_thjc4W",
     "discordIdentity": "discordIdentity_thjc4W",
     "steamIdentity": "steamIdentity_thjc4W",
-    "action": "action_thjc4W"
+    "feedback": "feedback_thjc4W",
+    "stackedMatch": "stackedMatch_thjc4W",
+    "stackedIdentity": "stackedIdentity_thjc4W",
+    "platformIdentity": "platformIdentity_thjc4W",
+    "platformNames": "platformNames_thjc4W",
+    "platformAvatar": "platformAvatar_thjc4W",
+    "platformBadge": "platformBadge_thjc4W",
+    "maskedAvatar": "maskedAvatar_thjc4W"
   },
   "486863": {
     "placeholderFill": "placeholderFill_yL2nEB"
@@ -17763,6 +17773,11 @@
   "677295": {
     "section": "section_bnpVhc"
   },
+  "677324": {
+    "available": "available_l1yrA-",
+    "cards": "cards_l1yrA-",
+    "dismiss": "dismiss_l1yrA-"
+  },
   "677407": {
     "modalContainer": "modalContainer_Kj9bKr",
     "warningSectionHeader": "warningSectionHeader_Kj9bKr"
@@ -17806,7 +17821,8 @@
   "679897": {
     "paymentTag": "paymentTag_tHiYcT",
     "paymentTagPositive": "paymentTagPositive_tHiYcT",
-    "paymentTagCritical": "paymentTagCritical_tHiYcT"
+    "paymentTagCritical": "paymentTagCritical_tHiYcT",
+    "orbsIcon": "orbsIcon_tHiYcT"
   },
   "680620": {
     "addFriendInputWrapper": "addFriendInputWrapper_jF-DiS",
@@ -20138,6 +20154,15 @@
     "text": "text_-wKTcX",
     "bar": "bar_-wKTcX",
     "progress": "progress_-wKTcX"
+  },
+  "767494": {
+    "footer": "footer_T-ROCo",
+    "copy": "copy_T-ROCo",
+    "server": "server_T-ROCo",
+    "attribution": "attribution_T-ROCo",
+    "avatar": "avatar_T-ROCo",
+    "lines": "lines_T-ROCo",
+    "link": "link_T-ROCo"
   },
   "767523": {
     "inputInner": "inputInner_-dEX_A",
