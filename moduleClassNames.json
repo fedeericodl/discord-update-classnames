@@ -7956,8 +7956,8 @@
     "captionSlot": "captionSlot_aJHRQn",
     "captionOwner": "captionOwner_aJHRQn",
     "captionOwnerName": "captionOwnerName_aJHRQn",
-    "gridItem": "gridItem_aJHRQn",
     "itemWide": "itemWide_aJHRQn",
+    "gridItem": "gridItem_aJHRQn",
     "lightThemeHover": "lightThemeHover_aJHRQn",
     "rowWide": "rowWide_aJHRQn",
     "selected": "selected_aJHRQn",
@@ -7981,6 +7981,7 @@
     "itemDeleting": "itemDeleting_aJHRQn",
     "itemWithActions": "itemWithActions_aJHRQn",
     "action": "action_aJHRQn",
+    "homeList": "homeList_aJHRQn",
     "actionVisible": "actionVisible_aJHRQn",
     "inlineAction": "inlineAction_aJHRQn",
     "gridCard": "gridCard_aJHRQn",
@@ -16521,7 +16522,9 @@
   },
   "540777": {
     "section": "section_RKZKkU",
-    "header": "header_RKZKkU"
+    "header": "header_RKZKkU",
+    "projectHeader": "projectHeader_RKZKkU",
+    "projectTitle": "projectTitle_RKZKkU"
   },
   "540796": {
     "body": "body_LoqBEX",
@@ -17861,8 +17864,8 @@
     "gradient": "gradient_08xPzs",
     "column": "column_08xPzs",
     "narrow": "narrow_08xPzs",
-    "card": "card_08xPzs",
-    "featuredCard": "featuredCard_08xPzs",
+    "projectSections": "projectSections_08xPzs",
+    "divider": "divider_08xPzs",
     "header": "header_08xPzs narrow_08xPzs",
     "serverName": "serverName_08xPzs",
     "description": "description_08xPzs",
@@ -24296,8 +24299,14 @@
     "dayHeading": "dayHeading_dCcwgH",
     "rows": "rows_dCcwgH",
     "row": "row_dCcwgH",
+    "rowCompact": "rowCompact_dCcwgH",
     "rowText": "rowText_dCcwgH",
-    "historyCard": "historyCard_dCcwgH"
+    "rowMeta": "rowMeta_dCcwgH",
+    "rowMetaText": "rowMetaText_dCcwgH",
+    "rowTrailing": "rowTrailing_dCcwgH",
+    "rowTrailingReveal": "rowTrailingReveal_dCcwgH",
+    "historyCard": "historyCard_dCcwgH",
+    "cardStack": "cardStack_dCcwgH"
   },
   "796951": {
     "container": "container_rc97-L",
@@ -26932,15 +26941,11 @@
   },
   "879330": {
     "projects": "projects_9nNLk-",
-    "projectsList": "projectsList_9nNLk-",
     "toolbar": "toolbar_9nNLk-",
     "search": "search_9nNLk-",
     "viewToggle": "viewToggle_9nNLk-",
     "viewToggleButton": "viewToggleButton_9nNLk-",
     "viewToggleButtonPressed": "viewToggleButtonPressed_9nNLk-",
-    "sections": "sections_9nNLk-",
-    "divider": "divider_9nNLk-",
-    "dividerList": "dividerList_9nNLk-",
     "searchEmpty": "searchEmpty_9nNLk-"
   },
   "879371": {
@@ -29246,6 +29251,7 @@
     "card": "card_fBqsWL gridCard_aJHRQn",
     "cover": "cover_fBqsWL gridCover_aJHRQn",
     "coverImage": "coverImage_fBqsWL gridCoverImage_aJHRQn",
+    "themedBackdrop": "themedBackdrop_fBqsWL",
     "actions": "actions_fBqsWL",
     "content": "content_fBqsWL gridContent_aJHRQn",
     "icon": "icon_fBqsWL",
