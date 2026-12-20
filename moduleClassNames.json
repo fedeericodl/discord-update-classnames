@@ -4271,13 +4271,23 @@
     "clickable": "clickable_7CAmDU"
   },
   "154600": {
-    "nameRow": "nameRow_qROSAv",
+    "identity": "identity_qROSAv",
+    "mediaColumn": "mediaColumn_qROSAv",
+    "mediaStage": "mediaStage_qROSAv",
+    "fieldsColumn": "fieldsColumn_qROSAv",
+    "coverTile": "coverTile_qROSAv",
+    "coverFrame": "coverFrame_qROSAv",
+    "coverImage": "coverImage_qROSAv",
+    "coverOverlay": "coverOverlay_qROSAv",
+    "coverBusy": "coverBusy_qROSAv",
+    "iconRow": "iconRow_qROSAv",
     "iconSlot": "iconSlot_qROSAv",
     "tile": "tile_qROSAv",
     "tileEmpty": "tileEmpty_qROSAv",
     "tileImage": "tileImage_qROSAv",
     "tileOverlay": "tileOverlay_qROSAv",
-    "nameField": "nameField_qROSAv",
+    "iconRemove": "iconRemove_qROSAv",
+    "coverHint": "coverHint_qROSAv",
     "fileInput": "fileInput_qROSAv"
   },
   "154862": {
