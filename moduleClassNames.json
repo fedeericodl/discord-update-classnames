@@ -8316,6 +8316,17 @@
   "281370": {
     "canvas": "canvas_09IxlN"
   },
+  "281743": {
+    "container": "container_wYAXYX",
+    "header": "header_wYAXYX",
+    "backButton": "backButton_wYAXYX",
+    "headerRow": "headerRow_wYAXYX",
+    "content": "content_wYAXYX",
+    "suggestionGrid": "suggestionGrid_wYAXYX",
+    "categoryFade": "categoryFade_wYAXYX",
+    "categoryText": "categoryText_wYAXYX",
+    "categoryName": "categoryName_wYAXYX"
+  },
   "282022": {
     "getXboxApp": "getXboxApp_LGWSzq",
     "getXboxAppBody": "getXboxAppBody_LGWSzq",
@@ -15315,17 +15326,6 @@
   "504115": {
     "anchor": "anchor_n_L45-"
   },
-  "504124": {
-    "container": "container_wYAXYX",
-    "header": "header_wYAXYX",
-    "backButton": "backButton_wYAXYX",
-    "headerRow": "headerRow_wYAXYX",
-    "content": "content_wYAXYX",
-    "suggestionGrid": "suggestionGrid_wYAXYX",
-    "categoryFade": "categoryFade_wYAXYX",
-    "categoryText": "categoryText_wYAXYX",
-    "categoryName": "categoryName_wYAXYX"
-  },
   "504492": {
     "cardPlacement": "cardPlacement_9tXtMM"
   },
@@ -21593,6 +21593,13 @@
     "trophyIconContainer": "trophyIconContainer_rx8XLM",
     "lockContainer": "lockContainer_rx8XLM",
     "confettiIcon": "confettiIcon_rx8XLM"
+  },
+  "700957": {
+    "forwardPreview": "forwardPreview_0g0qmy",
+    "linkContainer": "linkContainer_0g0qmy",
+    "linkIcon": "linkIcon_0g0qmy",
+    "applicationInfo": "applicationInfo_0g0qmy",
+    "cardImage": "cardImage_0g0qmy"
   },
   "701115": {
     "container": "container_uUFOpe",
@@ -28175,13 +28182,6 @@
     "unknownTitle": "unknownTitle_YlaVXE",
     "summary": "summary_YlaVXE",
     "time": "time_YlaVXE"
-  },
-  "923338": {
-    "forwardPreview": "forwardPreview_0g0qmy",
-    "linkContainer": "linkContainer_0g0qmy",
-    "linkIcon": "linkIcon_0g0qmy",
-    "applicationInfo": "applicationInfo_0g0qmy",
-    "cardImage": "cardImage_0g0qmy"
   },
   "924363": {
     "draftBadge": "draftBadge_jGF6_I"
