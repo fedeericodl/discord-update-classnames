@@ -203,12 +203,6 @@
     "activationNote": "activationNote_1dslv6",
     "activationNoteIcon": "activationNoteIcon_1dslv6"
   },
-  "7822": {
-    "container": "container_02awqf",
-    "infoIcon": "infoIcon_02awqf",
-    "spinnerControl": "spinnerControl_02awqf",
-    "spinner": "spinner_02awqf"
-  },
   "7834": {
     "participantOverflow": "participantOverflow_iSgWOH",
     "button": "button_iSgWOH"
@@ -4246,6 +4240,7 @@
   },
   "151408": {
     "trinketAnimationContainer": "trinketAnimationContainer_HXbzaB",
+    "gradientBackground": "gradientBackground_HXbzaB",
     "trinketAnimation": "trinketAnimation_HXbzaB"
   },
   "152113": {
@@ -6078,6 +6073,26 @@
   "208005": {
     "content": "content_7XCsmI",
     "scroller": "scroller_7XCsmI"
+  },
+  "208740": {
+    "container": "container_LpNLOM",
+    "wrapper": "wrapper_LpNLOM",
+    "headerRow": "headerRow_LpNLOM",
+    "header": "header_LpNLOM",
+    "visibilityInfo": "visibilityInfo_LpNLOM",
+    "icon": "icon_LpNLOM",
+    "closeButton": "closeButton_LpNLOM",
+    "closeIcon": "closeIcon_LpNLOM",
+    "stepContainer": "stepContainer_LpNLOM",
+    "stepDescription": "stepDescription_LpNLOM",
+    "completed": "completed_LpNLOM",
+    "stepName": "stepName_LpNLOM",
+    "checklist": "checklist_LpNLOM",
+    "stepStatus": "stepStatus_LpNLOM",
+    "step": "step_LpNLOM",
+    "rolesList": "rolesList_LpNLOM",
+    "rolePill": "rolePill_LpNLOM",
+    "listContainer": "listContainer_LpNLOM"
   },
   "208785": {
     "wrapper": "wrapper_aD5zqo",
@@ -9273,11 +9288,6 @@
     "playPausePop": "playPausePop_FJ99sr",
     "playPausePopIcon": "playPausePopIcon_FJ99sr",
     "videoButton": "videoButton_FJ99sr",
-    "playbackSpeedButton": "playbackSpeedButton_FJ99sr",
-    "playbackSpeedLabel": "playbackSpeedLabel_FJ99sr",
-    "playbackSpeedPopout": "playbackSpeedPopout_FJ99sr",
-    "playbackSpeedMenu": "playbackSpeedMenu_FJ99sr",
-    "playbackSpeedLabelCustom": "playbackSpeedLabelCustom_FJ99sr",
     "overlayContentHidden": "overlayContentHidden_FJ99sr",
     "hostedFloating": "hostedFloating_FJ99sr",
     "hostedVideo": "hostedVideo_FJ99sr"
@@ -15089,28 +15099,6 @@
     "name": "name_M5fVqw",
     "label": "label_M5fVqw"
   },
-  "497437": {
-    "composer": "composer_CQ1SDL",
-    "composerRow": "composerRow_CQ1SDL",
-    "composerGlow": "composerGlow_CQ1SDL",
-    "composerGlowVisible": "composerGlowVisible_CQ1SDL",
-    "composerHighlight": "composerHighlight_CQ1SDL",
-    "composerGlowTop": "composerGlowTop_CQ1SDL",
-    "composerGlowBottom": "composerGlowBottom_CQ1SDL",
-    "composerHintOverlay": "composerHintOverlay_CQ1SDL",
-    "composerHintText": "composerHintText_CQ1SDL",
-    "composerHintTyped": "composerHintTyped_CQ1SDL",
-    "composerActions": "composerActions_CQ1SDL",
-    "composerAttachments": "composerAttachments_CQ1SDL",
-    "composerTrailingSlotButton": "composerTrailingSlotButton_CQ1SDL",
-    "composerPlusButton": "composerPlusButton_CQ1SDL",
-    "composerPlusIcon": "composerPlusIcon_CQ1SDL",
-    "composerAttachButton": "composerAttachButton_CQ1SDL",
-    "composerStopButton": "composerStopButton_CQ1SDL",
-    "composerEditor": "composerEditor_CQ1SDL",
-    "composerInput": "composerInput_CQ1SDL",
-    "composerSend": "composerSend_CQ1SDL"
-  },
   "497780": {
     "obscuredIcon": "obscuredIcon_CTKT2m"
   },
@@ -18608,12 +18596,6 @@
   "603933": {
     "keybinds": "keybinds_K3du_B",
     "divider": "divider_K3du_B"
-  },
-  "604017": {
-    "bugReporterSubmitModalRoot": "bugReporterSubmitModalRoot_HbY48n",
-    "modalContent": "modalContent_HbY48n",
-    "closeButton": "closeButton_HbY48n",
-    "submitText": "submitText_HbY48n"
   },
   "604280": {
     "header": "header_E7xgJz",
@@ -22172,6 +22154,28 @@
     "childContainer": "childContainer_d3vyhc",
     "redesignIconChildContainer": "redesignIconChildContainer_d3vyhc"
   },
+  "719818": {
+    "composer": "composer_CQ1SDL",
+    "composerRow": "composerRow_CQ1SDL",
+    "composerGlow": "composerGlow_CQ1SDL",
+    "composerGlowVisible": "composerGlowVisible_CQ1SDL",
+    "composerHighlight": "composerHighlight_CQ1SDL",
+    "composerGlowTop": "composerGlowTop_CQ1SDL",
+    "composerGlowBottom": "composerGlowBottom_CQ1SDL",
+    "composerHintOverlay": "composerHintOverlay_CQ1SDL",
+    "composerHintText": "composerHintText_CQ1SDL",
+    "composerHintTyped": "composerHintTyped_CQ1SDL",
+    "composerActions": "composerActions_CQ1SDL",
+    "composerAttachments": "composerAttachments_CQ1SDL",
+    "composerTrailingSlotButton": "composerTrailingSlotButton_CQ1SDL",
+    "composerPlusButton": "composerPlusButton_CQ1SDL",
+    "composerPlusIcon": "composerPlusIcon_CQ1SDL",
+    "composerAttachButton": "composerAttachButton_CQ1SDL",
+    "composerStopButton": "composerStopButton_CQ1SDL",
+    "composerEditor": "composerEditor_CQ1SDL",
+    "composerInput": "composerInput_CQ1SDL",
+    "composerSend": "composerSend_CQ1SDL"
+  },
   "719908": {
     "options": "options_M5XkJY",
     "textboxContainer": "textboxContainer_M5XkJY"
@@ -23114,9 +23118,6 @@
   },
   "750672": {
     "container": "container_OfPEKW"
-  },
-  "751114": {
-    "container": "container_iIwA5e"
   },
   "751686": {
     "clickableSticker": "clickableSticker_y33UtT",
@@ -25356,6 +25357,12 @@
     "avatarBackground": "avatarBackground_r9JhIo",
     "avatar": "avatar_r9JhIo"
   },
+  "826398": {
+    "bugReporterSubmitModalRoot": "bugReporterSubmitModalRoot_HbY48n",
+    "modalContent": "modalContent_HbY48n",
+    "closeButton": "closeButton_HbY48n",
+    "submitText": "submitText_HbY48n"
+  },
   "826706": {
     "striked": "striked_gLlwxp"
   },
@@ -27237,6 +27244,11 @@
     "agents": "agents_KXlsKA",
     "agent": "agent_KXlsKA",
     "agentOverflow": "agentOverflow_KXlsKA"
+  },
+  "883904": {
+    "container": "container_Q4VxVo",
+    "trailing": "trailing_Q4VxVo",
+    "spinner": "spinner_Q4VxVo"
   },
   "884362": {
     "container": "container_2IR9L0",
@@ -30201,26 +30213,6 @@
     "selected": "selected_AtvFBu",
     "nativeSourceTypeButton": "nativeSourceTypeButton_AtvFBu",
     "nativeSourceTypeButtonInner": "nativeSourceTypeButtonInner_AtvFBu"
-  },
-  "986359": {
-    "container": "container_LpNLOM",
-    "wrapper": "wrapper_LpNLOM",
-    "headerRow": "headerRow_LpNLOM",
-    "header": "header_LpNLOM",
-    "visibilityInfo": "visibilityInfo_LpNLOM",
-    "icon": "icon_LpNLOM",
-    "closeButton": "closeButton_LpNLOM",
-    "closeIcon": "closeIcon_LpNLOM",
-    "stepContainer": "stepContainer_LpNLOM",
-    "stepDescription": "stepDescription_LpNLOM",
-    "completed": "completed_LpNLOM",
-    "stepName": "stepName_LpNLOM",
-    "checklist": "checklist_LpNLOM",
-    "stepStatus": "stepStatus_LpNLOM",
-    "step": "step_LpNLOM",
-    "rolesList": "rolesList_LpNLOM",
-    "rolePill": "rolePill_LpNLOM",
-    "listContainer": "listContainer_LpNLOM"
   },
   "986531": {
     "container": "container_rfDq2B",
