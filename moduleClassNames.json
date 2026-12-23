@@ -10407,11 +10407,9 @@
   },
   "346396": {
     "bar": "bar__a4uat",
-    "barWithActions": "barWithActions__a4uat",
     "notice": "notice__a4uat",
     "icon": "icon__a4uat",
-    "label": "label__a4uat",
-    "actions": "actions__a4uat"
+    "label": "label__a4uat"
   },
   "346905": {
     "searchIndexAnimation": "searchIndexAnimation_K6odk-",
