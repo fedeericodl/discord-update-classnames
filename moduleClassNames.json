@@ -7537,10 +7537,10 @@
     "card": "card_dyTp5R",
     "effortCard": "effortCard_dyTp5R",
     "header": "header_dyTp5R",
-    "headerValue": "headerValue_dyTp5R",
-    "headerValueExit": "headerValueExit_dyTp5R",
-    "headerValueEnter": "headerValueEnter_dyTp5R",
     "scale": "scale_dyTp5R",
+    "sliderGroup": "sliderGroup_dyTp5R",
+    "usageNoteSlot": "usageNoteSlot_dyTp5R",
+    "usageNote": "usageNote_dyTp5R",
     "staffOptions": "staffOptions_dyTp5R",
     "trigger": "trigger_dyTp5R"
   },
@@ -21843,7 +21843,10 @@
     "outerContainer": "outerContainer_GAXaiU"
   },
   "707940": {
-    "ends": "ends_tfXQFl"
+    "ends": "ends_tfXQFl",
+    "start": "start_tfXQFl",
+    "center": "center_tfXQFl",
+    "end": "end_tfXQFl"
   },
   "707989": {
     "subscriptionsContainer": "subscriptionsContainer_w3PABY",
