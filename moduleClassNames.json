@@ -5302,9 +5302,12 @@
     "setupFields": "setupFields_mpFQHm",
     "settingsSectionHeader": "settingsSectionHeader_mpFQHm",
     "settingsSelect": "settingsSelect_mpFQHm",
+    "secretField": "secretField_mpFQHm",
     "settingsField": "settingsField_mpFQHm",
-    "secretRow": "secretRow_mpFQHm",
-    "secretRowInfo": "secretRowInfo_mpFQHm",
+    "secretHeader": "secretHeader_mpFQHm",
+    "secretSaved": "secretSaved_mpFQHm",
+    "secretInputRow": "secretInputRow_mpFQHm",
+    "secretMenuTrigger": "secretMenuTrigger_mpFQHm",
     "settingsLoading": "settingsLoading_mpFQHm"
   },
   "183531": {
@@ -5712,9 +5715,6 @@
     "content": "content_ZWbFoF",
     "errorContainer": "errorContainer_ZWbFoF",
     "error": "error_ZWbFoF"
-  },
-  "195679": {
-    "compact": "compact_IT5ZcF"
   },
   "195702": {
     "progressBarContainer": "progressBarContainer_5nm40Y",
@@ -11676,6 +11676,46 @@
     "subButton": "subButton_7GLVMr",
     "whiteSubButton": "whiteSubButton_7GLVMr",
     "tier2Gradient": "tier2Gradient_7GLVMr"
+  },
+  "386791": {
+    "grid": "grid_8AjkuS",
+    "swatch": "swatch_8AjkuS",
+    "largeSwatch": "largeSwatch_8AjkuS",
+    "activeSwatch": "activeSwatch_8AjkuS",
+    "swatchFill": "swatchFill_8AjkuS",
+    "emptyFill": "emptyFill_8AjkuS",
+    "cornerPencil": "cornerPencil_8AjkuS",
+    "lightTone": "lightTone_8AjkuS",
+    "darkTone": "darkTone_8AjkuS",
+    "gradientRow": "gradientRow_8AjkuS",
+    "stopBar": "stopBar_8AjkuS",
+    "singleRowStopBar": "singleRowStopBar_8AjkuS",
+    "multiRowStopBar": "multiRowStopBar_8AjkuS",
+    "stopBarWithActions": "stopBarWithActions_8AjkuS",
+    "stop": "stop_8AjkuS",
+    "stopHandle": "stopHandle_8AjkuS",
+    "activeStop": "activeStop_8AjkuS",
+    "swatchPicker": "swatchPicker_8AjkuS",
+    "popover": "popover_8AjkuS",
+    "dialog": "dialog_8AjkuS",
+    "customEditor": "customEditor_8AjkuS",
+    "panel": "panel_8AjkuS",
+    "panelDivider": "panelDivider_8AjkuS",
+    "editor": "editor_8AjkuS",
+    "area": "area_8AjkuS",
+    "thumb": "thumb_8AjkuS",
+    "hueSlider": "hueSlider_8AjkuS",
+    "hueTrack": "hueTrack_8AjkuS",
+    "hueThumb": "hueThumb_8AjkuS",
+    "hexField": "hexField_8AjkuS",
+    "recentColors": "recentColors_8AjkuS",
+    "recentEmpty": "recentEmpty_8AjkuS",
+    "inputField": "inputField_8AjkuS",
+    "inputFieldOpen": "inputFieldOpen_8AjkuS",
+    "trigger": "trigger_8AjkuS",
+    "triggerSwatch": "triggerSwatch_8AjkuS",
+    "triggerText": "triggerText_8AjkuS",
+    "triggerChevron": "triggerChevron_8AjkuS"
   },
   "387993": {
     "systemMessageContainer": "systemMessageContainer_B_x1zA",
@@ -27813,6 +27853,9 @@
     "divider": "divider_gOJLua",
     "dividerWithMargin": "dividerWithMargin_gOJLua",
     "footerLineItemSpacing": "footerLineItemSpacing_gOJLua"
+  },
+  "901708": {
+    "compact": "compact_IT5ZcF"
   },
   "901748": {
     "tags": "tags_EHey4f",
