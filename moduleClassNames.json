@@ -4290,6 +4290,8 @@
     "attachmentName": "attachmentName_RIbQ1J",
     "attachmentChipCompact": "attachmentChipCompact_RIbQ1J",
     "attachmentChipButton": "attachmentChipButton_RIbQ1J",
+    "attachmentChipInteractive": "attachmentChipInteractive_RIbQ1J",
+    "attachmentChipTrigger": "attachmentChipTrigger_RIbQ1J",
     "attachmentSpinner": "attachmentSpinner_RIbQ1J",
     "attachmentRemoveButton": "attachmentRemoveButton_RIbQ1J"
   },
