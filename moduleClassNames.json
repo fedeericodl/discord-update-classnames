@@ -990,6 +990,22 @@
   "35929": {
     "container": "container_EqjDWO"
   },
+  "36537": {
+    "searchResultsWrap": "searchResultsWrap_QHVbp3",
+    "scroller": "scroller_QHVbp3",
+    "emptyResultsWrap": "emptyResultsWrap_QHVbp3",
+    "emptyResultsContent": "emptyResultsContent_QHVbp3",
+    "emptyResultsText": "emptyResultsText_QHVbp3",
+    "stillIndexing": "stillIndexing_QHVbp3",
+    "noResultsImage": "noResultsImage_QHVbp3",
+    "errorImage": "errorImage_QHVbp3",
+    "errorMessage": "errorMessage_QHVbp3",
+    "noResults": "noResults_QHVbp3",
+    "alt": "alt_QHVbp3",
+    "helpMessageContainer": "helpMessageContainer_QHVbp3",
+    "paginationLimitHeader": "paginationLimitHeader_QHVbp3",
+    "paginationDock": "paginationDock_QHVbp3"
+  },
   "36667": {
     "bannerContainer": "bannerContainer_TZewe0",
     "bannerContent": "bannerContent_TZewe0",
@@ -3345,6 +3361,18 @@
     "guildInfo": "guildInfo_iS73NO",
     "guildIcon": "guildIcon_iS73NO"
   },
+  "120410": {
+    "searchHeader": "searchHeader_DAJqRF",
+    "searchHeaderWithSubtitle": "searchHeaderWithSubtitle_DAJqRF",
+    "searchModeAndFiltersContainer": "searchModeAndFiltersContainer_DAJqRF",
+    "helpdeskLink": "helpdeskLink_DAJqRF",
+    "totalResultsWrapper": "totalResultsWrapper_DAJqRF",
+    "totalResults": "totalResults_DAJqRF",
+    "totalResultsWithSubtitle": "totalResultsWithSubtitle_DAJqRF",
+    "spinnerWrapper": "spinnerWrapper_DAJqRF",
+    "spinner": "spinner_DAJqRF",
+    "spinnerPath": "spinnerPath_DAJqRF"
+  },
   "120842": {
     "container": "container_73Jh6f",
     "animatedText": "animatedText_73Jh6f"
@@ -4942,7 +4970,10 @@
     "avatar": "avatar_06M6oI"
   },
   "172039": {
-    "chat": "chat_S4eA6_"
+    "chat": "chat_S4eA6_",
+    "searchHeaderChildren": "searchHeaderChildren_S4eA6_",
+    "search": "search_S4eA6_",
+    "searchResults": "searchResults_S4eA6_"
   },
   "172682": {
     "history": "history_tBL6uT",
@@ -7544,6 +7575,7 @@
     "usageNoteSlot": "usageNoteSlot_dyTp5R",
     "usageNote": "usageNote_dyTp5R",
     "staffOptions": "staffOptions_dyTp5R",
+    "collaboratorChatSection": "collaboratorChatSection_dyTp5R",
     "trigger": "trigger_dyTp5R"
   },
   "254849": {
@@ -10464,6 +10496,12 @@
   "349095": {
     "headingWrapper": "headingWrapper_4L5sf6",
     "headingControls": "headingControls_4L5sf6"
+  },
+  "349164": {
+    "gatedContent": "gatedContent_xRyu39",
+    "title": "title_xRyu39",
+    "subtitle": "subtitle_xRyu39",
+    "description": "description_xRyu39"
   },
   "349420": {
     "cardPlacement": "cardPlacement_02OLeW"
@@ -16555,6 +16593,21 @@
     "disabled": "disabled_I4ubrz",
     "disabledContainer": "disabledContainer_I4ubrz"
   },
+  "537538": {
+    "collapse": "collapse_iTjAU7",
+    "collapseAttachedBelow": "collapseAttachedBelow_iTjAU7",
+    "collapseOpen": "collapseOpen_iTjAU7",
+    "collapseClosing": "collapseClosing_iTjAU7",
+    "inner": "inner_iTjAU7",
+    "bar": "bar_iTjAU7",
+    "copy": "copy_iTjAU7",
+    "avatars": "avatars_iTjAU7",
+    "avatarItem": "avatarItem_iTjAU7",
+    "avatarOverlapped": "avatarOverlapped_iTjAU7",
+    "more": "more_iTjAU7",
+    "controls": "controls_iTjAU7",
+    "closeButton": "closeButton_iTjAU7"
+  },
   "537911": {
     "emojiListRow": "emojiListRow_6OcK5D",
     "newlyAddedHighlightContainer": "newlyAddedHighlightContainer_6OcK5D",
@@ -18459,6 +18512,15 @@
     "wrapper": "wrapper_lr_9K9",
     "icons": "icons_lr_9K9",
     "defaultIcon": "defaultIcon_lr_9K9"
+  },
+  "596490": {
+    "titleRow": "titleRow_HBLb84",
+    "iconWrapper": "iconWrapper_HBLb84",
+    "channelName": "channelName_HBLb84",
+    "subtitle": "subtitle_HBLb84",
+    "subtitleExpand": "subtitleExpand_HBLb84",
+    "subtitleExpandText": "subtitleExpandText_HBLb84",
+    "divider": "divider_HBLb84"
   },
   "596835": {
     "qrCodeOverlay": "qrCodeOverlay_d4-PpI",
@@ -21009,6 +21071,9 @@
     "warningInput": "warningInput_0zqV5Z",
     "warningText": "warningText_0zqV5Z"
   },
+  "681531": {
+    "bar": "bar_tAD8cM"
+  },
   "681655": {
     "content": "content_3nvfyU"
   },
@@ -22228,6 +22293,8 @@
     "composerHighlight": "composerHighlight_CQ1SDL",
     "composerGlowTop": "composerGlowTop_CQ1SDL",
     "composerGlowBottom": "composerGlowBottom_CQ1SDL",
+    "composerInputWrap": "composerInputWrap_CQ1SDL",
+    "composerPrefixPill": "composerPrefixPill_CQ1SDL",
     "composerHintOverlay": "composerHintOverlay_CQ1SDL",
     "composerHintText": "composerHintText_CQ1SDL",
     "composerHintTyped": "composerHintTyped_CQ1SDL",
@@ -25115,6 +25182,10 @@
     "attachment": "attachment_zDew4v",
     "removeAttachment": "removeAttachment_zDew4v",
     "fileInput": "fileInput_zDew4v"
+  },
+  "814316": {
+    "scroller": "scroller_wmABvb",
+    "wrapper": "wrapper_wmABvb"
   },
   "814750": {
     "itemLocked": "itemLocked_1AAMiH",
