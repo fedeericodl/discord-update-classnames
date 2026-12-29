@@ -11814,7 +11814,9 @@
     "tabSolid": "tabSolid_l7oXIt",
     "tabButton": "tabButton_l7oXIt",
     "tabIcon": "tabIcon_l7oXIt",
-    "tabLabel": "tabLabel_l7oXIt"
+    "tabLabel": "tabLabel_l7oXIt",
+    "tabsReordering": "tabsReordering_l7oXIt",
+    "tabDragging": "tabDragging_l7oXIt"
   },
   "388636": {
     "container": "container__srsUG",
@@ -22168,17 +22170,18 @@
     "overflowable": "overflowable_7AR6oU"
   },
   "715803": {
-    "window": "window_SX_Cl2",
-    "hovered": "hovered_SX_Cl2",
     "card": "card_SX_Cl2",
-    "guildIcon": "guildIcon_SX_Cl2",
-    "appName": "appName_SX_Cl2",
     "preview": "preview_SX_Cl2",
     "previewButton": "previewButton_SX_Cl2",
     "frameTarget": "frameTarget_SX_Cl2",
-    "overlayBadge": "overlayBadge_SX_Cl2",
+    "overlay": "overlay_SX_Cl2",
     "shown": "shown_SX_Cl2",
-    "closeBadge": "closeBadge_SX_Cl2",
+    "topBar": "topBar_SX_Cl2",
+    "appIdentity": "appIdentity_SX_Cl2",
+    "guildIcon": "guildIcon_SX_Cl2",
+    "appName": "appName_SX_Cl2",
+    "topActions": "topActions_SX_Cl2",
+    "overlayButton": "overlayButton_SX_Cl2",
     "soundBadge": "soundBadge_SX_Cl2",
     "keeper": "keeper_SX_Cl2"
   },
