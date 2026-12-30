@@ -1148,7 +1148,6 @@
     "previewAction": "previewAction_djJpbL",
     "previewName": "previewName_djJpbL",
     "description": "description_djJpbL",
-    "originalCreator": "originalCreator_djJpbL",
     "tags": "tags_djJpbL",
     "content": "content_djJpbL",
     "icon": "icon_djJpbL",
@@ -1156,10 +1155,7 @@
     "iconTile": "iconTile_djJpbL",
     "text": "text_djJpbL",
     "footer": "footer_djJpbL",
-    "attribution": "attribution_djJpbL",
-    "creatorLines": "creatorLines_djJpbL",
-    "creatorName": "creatorName_djJpbL",
-    "creatorNameText": "creatorNameText_djJpbL"
+    "attribution": "attribution_djJpbL"
   },
   "41821": {
     "cloudPlaySection": "cloudPlaySection_1HA-j7",
@@ -4225,6 +4221,13 @@
     "thumbnail": "thumbnail_hKMjy9",
     "overlay": "overlay_hKMjy9",
     "playButton": "playButton_hKMjy9"
+  },
+  "150296": {
+    "trigger": "trigger_kU31IU",
+    "popover": "popover_kU31IU",
+    "glow": "glow_kU31IU",
+    "copy": "copy_kU31IU",
+    "icon": "icon_kU31IU"
   },
   "150319": {
     "selectGuild": "selectGuild_9g3egx",
@@ -22293,6 +22296,17 @@
   "718925": {
     "fieldWrapper": "fieldWrapper_pvVWUB"
   },
+  "719083": {
+    "row": "row_SvaDzG",
+    "label": "label_SvaDzG",
+    "originalCreator": "originalCreator_SvaDzG",
+    "creatorName": "creatorName_SvaDzG",
+    "creatorGroup": "creatorGroup_SvaDzG",
+    "creatorGroupClickable": "creatorGroupClickable_SvaDzG",
+    "creatorAvatar": "creatorAvatar_SvaDzG",
+    "creatorNameEllipsis": "creatorNameEllipsis_SvaDzG",
+    "creatorNameText": "creatorNameText_SvaDzG"
+  },
   "719126": {
     "container": "container_gLR1C5",
     "bannerImage": "bannerImage_gLR1C5",
@@ -22336,6 +22350,8 @@
     "composerActions": "composerActions_CQ1SDL",
     "composerAttachments": "composerAttachments_CQ1SDL",
     "composerTrailingSlotButton": "composerTrailingSlotButton_CQ1SDL",
+    "composerActionsFlush": "composerActionsFlush_CQ1SDL",
+    "composerStopSlot": "composerStopSlot_CQ1SDL",
     "composerPlusButton": "composerPlusButton_CQ1SDL",
     "composerPlusIcon": "composerPlusIcon_CQ1SDL",
     "composerAttachButton": "composerAttachButton_CQ1SDL",
@@ -22622,8 +22638,6 @@
   "730201": {
     "footer": "footer_gBge6h",
     "popoutInner": "popoutInner_gBge6h",
-    "modalCard": "modalCard_gBge6h",
-    "footerGlow": "footerGlow_gBge6h",
     "footerRow": "footerRow_gBge6h",
     "creator": "creator_gBge6h"
   },
@@ -22979,9 +22993,8 @@
     "cardHeader": "cardHeader_OjQA3T",
     "appIcon": "appIcon_OjQA3T",
     "cardSwitch": "cardSwitch_OjQA3T",
-    "creatorRow": "creatorRow_OjQA3T",
-    "creatorTrigger": "creatorTrigger_OjQA3T",
     "cardFooter": "cardFooter_OjQA3T",
+    "creatorRow": "creatorRow_OjQA3T",
     "gamesSummary": "gamesSummary_OjQA3T",
     "gamesIcon": "gamesIcon_OjQA3T",
     "gameList": "gameList_OjQA3T",
@@ -25932,8 +25945,7 @@
     "glow": "glow_-FR8F3",
     "glowImage": "glowImage_-FR8F3",
     "glowImageThinking": "glowImageThinking_-FR8F3",
-    "glowRight": "glowRight_-FR8F3",
-    "glowLayerIntro": "glowLayerIntro_-FR8F3"
+    "glowRight": "glowRight_-FR8F3"
   },
   "840091": {
     "wand": "wand_N9h0kO",
