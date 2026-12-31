@@ -6425,6 +6425,17 @@
     "podiumRowExit": "podiumRowExit_yz6RlA",
     "podiumRowExitItem": "podiumRowExitItem_yz6RlA"
   },
+  "219401": {
+    "permissionsContainer": "permissionsContainer_whSvVg",
+    "permissionsItemContainer": "permissionsItemContainer_whSvVg",
+    "permissionsItem": "permissionsItem_whSvVg",
+    "permissionsDescription": "permissionsDescription_whSvVg",
+    "permissionChiplet": "permissionChiplet_whSvVg",
+    "noModPerms": "noModPerms_whSvVg",
+    "elevatedPermission": "elevatedPermission_whSvVg",
+    "headerContainer": "headerContainer_whSvVg",
+    "viewAllPermissions": "viewAllPermissions_whSvVg"
+  },
   "219407": {
     "card": "card_GWwbVP",
     "overflowable": "overflowable_GWwbVP"
@@ -9747,6 +9758,14 @@
   "318859": {
     "divider": "divider_gue6h7"
   },
+  "319063": {
+    "wrapper": "wrapper_ad8ori",
+    "card": "card_ad8ori",
+    "cardStacked": "cardStacked_ad8ori",
+    "item": "item_ad8ori",
+    "icon": "icon_ad8ori",
+    "text": "text_ad8ori"
+  },
   "319313": {
     "card": "card_V_KmCZ",
     "collapsed": "collapsed_V_KmCZ",
@@ -10072,6 +10091,8 @@
     "interactive": "interactive_SkDWjH",
     "open": "open_SkDWjH",
     "icon": "icon_SkDWjH",
+    "triggerPersonalIcon": "triggerPersonalIcon_SkDWjH",
+    "chevron": "chevron_SkDWjH",
     "label": "label_SkDWjH",
     "panel": "panel_SkDWjH",
     "search": "search_SkDWjH",
@@ -13490,17 +13511,6 @@
     "reactionEmote": "reactionEmote_oEcaml",
     "dot": "dot_oEcaml"
   },
-  "441782": {
-    "permissionsContainer": "permissionsContainer_whSvVg",
-    "permissionsItemContainer": "permissionsItemContainer_whSvVg",
-    "permissionsItem": "permissionsItem_whSvVg",
-    "permissionsDescription": "permissionsDescription_whSvVg",
-    "permissionChiplet": "permissionChiplet_whSvVg",
-    "noModPerms": "noModPerms_whSvVg",
-    "elevatedPermission": "elevatedPermission_whSvVg",
-    "headerContainer": "headerContainer_whSvVg",
-    "viewAllPermissions": "viewAllPermissions_whSvVg"
-  },
   "441920": {
     "preview": "preview_r2yyzy",
     "graphic": "graphic_r2yyzy",
@@ -13580,6 +13590,8 @@
     "bodyList": "bodyList_nAU-CT",
     "showMoreDivider": "showMoreDivider_nAU-CT",
     "showMoreLine": "showMoreLine_nAU-CT",
+    "showMoreLineStart": "showMoreLineStart_nAU-CT",
+    "showMoreLineEnd": "showMoreLineEnd_nAU-CT",
     "showMoreButton": "showMoreButton_nAU-CT",
     "listShowAll": "listShowAll_nAU-CT",
     "lightTheme": "lightTheme_nAU-CT",
@@ -16798,10 +16810,12 @@
   },
   "540777": {
     "section": "section_RKZKkU",
+    "projectSection": "projectSection_RKZKkU",
     "header": "header_RKZKkU",
     "projectHeader": "projectHeader_RKZKkU",
     "headerIcon": "headerIcon_RKZKkU",
-    "projectTitle": "projectTitle_RKZKkU"
+    "projectTitle": "projectTitle_RKZKkU",
+    "subtitle": "subtitle_RKZKkU"
   },
   "540796": {
     "body": "body_LoqBEX",
@@ -18154,7 +18168,6 @@
     "content": "content_08xPzs",
     "gradient": "gradient_08xPzs",
     "column": "column_08xPzs",
-    "divider": "divider_08xPzs",
     "headerWork": "headerWork_08xPzs",
     "heroTitle": "heroTitle_08xPzs",
     "workBrandRow": "workBrandRow_08xPzs",
@@ -18162,7 +18175,7 @@
     "workBrandMeta": "workBrandMeta_08xPzs",
     "workDescription": "workDescription_08xPzs",
     "serverName": "serverName_08xPzs",
-    "description": "description_08xPzs",
+    "heroDescription": "heroDescription_08xPzs",
     "projectsFetchState": "projectsFetchState_08xPzs",
     "inset": "inset_08xPzs"
   },
@@ -20527,6 +20540,12 @@
     "compactAppName": "compactAppName_LlTAVD",
     "compactExpired": "compactExpired_LlTAVD"
   },
+  "657178": {
+    "pill": "pill_MhbYGY",
+    "name": "name_MhbYGY",
+    "caretRight": "caretRight_MhbYGY",
+    "caretBottom": "caretBottom_MhbYGY"
+  },
   "657985": {
     "activatePage": "activatePage_RST85l",
     "content": "content_RST85l",
@@ -22088,12 +22107,19 @@
     "noticeIcon": "noticeIcon_R7QFNr",
     "target": "target_R7QFNr",
     "revealVeil": "revealVeil_R7QFNr",
+    "completeOverlay": "completeOverlay_R7QFNr",
+    "loadingIconWrap": "loadingIconWrap_R7QFNr",
+    "icon": "icon_R7QFNr",
+    "loadingIconHalo": "loadingIconHalo_R7QFNr",
+    "loadingIconFloat": "loadingIconFloat_R7QFNr",
+    "loadingIconComplete": "loadingIconComplete_R7QFNr",
+    "loadingCardComplete": "loadingCardComplete_R7QFNr",
+    "slowHint": "slowHint_R7QFNr",
     "progressBar": "progressBar_R7QFNr",
     "sidebar": "sidebar_R7QFNr",
     "scroller": "scroller_R7QFNr",
     "details": "details_R7QFNr",
     "includes": "includes_R7QFNr",
-    "icon": "icon_R7QFNr",
     "description": "description_R7QFNr",
     "rows": "rows_R7QFNr",
     "row": "row_R7QFNr",
@@ -26989,7 +27015,7 @@
   },
   "871643": {
     "card": "card_gFJn6I",
-    "header": "header_gFJn6I",
+    "topRow": "topRow_gFJn6I",
     "heading": "heading_gFJn6I",
     "title": "title_gFJn6I",
     "steps": "steps_gFJn6I",
@@ -27335,6 +27361,7 @@
   },
   "879330": {
     "projects": "projects_9nNLk-",
+    "projectsList": "projectsList_9nNLk-",
     "toolbar": "toolbar_9nNLk-",
     "search": "search_9nNLk-",
     "viewToggle": "viewToggle_9nNLk-",
@@ -29638,13 +29665,14 @@
     "background": "background_qZsksx"
   },
   "958539": {
+    "rows": "rows_fBqsWL",
     "grid": "grid_fBqsWL grid_l6zjSo",
+    "screenshotRow": "screenshotRow_fBqsWL",
+    "coverImage": "coverImage_fBqsWL gridCoverImage_aJHRQn",
     "item": "item_fBqsWL gridItem_aJHRQn",
     "itemLightTheme": "itemLightTheme_fBqsWL lightThemeHover_aJHRQn",
     "card": "card_fBqsWL gridCard_aJHRQn",
     "cover": "cover_fBqsWL gridCover_aJHRQn",
-    "coverImage": "coverImage_fBqsWL gridCoverImage_aJHRQn",
-    "themedBackdrop": "themedBackdrop_fBqsWL",
     "actions": "actions_fBqsWL",
     "content": "content_fBqsWL gridContent_aJHRQn",
     "icon": "icon_fBqsWL",
