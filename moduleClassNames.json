@@ -837,6 +837,12 @@
     "sliderVisible": "sliderVisible_QlL4f-",
     "mediaBar": "mediaBar_QlL4f-"
   },
+  "28905": {
+    "previewContainer": "previewContainer_CM-7MR",
+    "quote": "quote_CM-7MR",
+    "content": "content_CM-7MR",
+    "previewImage": "previewImage_CM-7MR"
+  },
   "29073": {
     "panel": "panel__y8rI_",
     "panelWithPopouts": "panelWithPopouts__y8rI_",
@@ -8773,6 +8779,68 @@
     "rightButtons": "rightButtons_8Ei6w_",
     "overlay": "overlay_8Ei6w_"
   },
+  "293657": {
+    "card": "card_OPqq5M",
+    "sceneWrap": "sceneWrap_OPqq5M",
+    "scene": "scene_OPqq5M",
+    "inlineRow": "inlineRow_OPqq5M",
+    "spreadRow": "spreadRow_OPqq5M",
+    "liveDot": "liveDot_OPqq5M",
+    "subtleIcon": "subtleIcon_OPqq5M",
+    "brandIcon": "brandIcon_OPqq5M",
+    "positiveIcon": "positiveIcon_OPqq5M",
+    "pill": "pill_OPqq5M",
+    "profileWidget": "profileWidget_OPqq5M",
+    "profileHero": "profileHero_OPqq5M",
+    "profileHeroCopy": "profileHeroCopy_OPqq5M",
+    "profileCover": "profileCover_OPqq5M",
+    "profileGrid": "profileGrid_OPqq5M",
+    "gameItem": "gameItem_OPqq5M",
+    "gameThumb": "gameThumb_OPqq5M",
+    "gameThumbCritical": "gameThumbCritical_OPqq5M",
+    "gameThumbWarning": "gameThumbWarning_OPqq5M",
+    "gameThumbInfo": "gameThumbInfo_OPqq5M",
+    "gameThumbPositive": "gameThumbPositive_OPqq5M",
+    "gameMeta": "gameMeta_OPqq5M",
+    "appHeader": "appHeader_OPqq5M",
+    "appBody": "appBody_OPqq5M",
+    "calendarWeek": "calendarWeek_OPqq5M",
+    "calendarDay": "calendarDay_OPqq5M",
+    "calendarDayActive": "calendarDayActive_OPqq5M",
+    "eventDot": "eventDot_OPqq5M",
+    "eventDotSpacer": "eventDotSpacer_OPqq5M",
+    "eventList": "eventList_OPqq5M",
+    "eventRow": "eventRow_OPqq5M",
+    "eventInfo": "eventInfo_OPqq5M",
+    "avatarStack": "avatarStack_OPqq5M",
+    "voiceScene": "voiceScene_OPqq5M",
+    "voiceRoomHud": "voiceRoomHud_OPqq5M",
+    "voiceHudPill": "voiceHudPill_OPqq5M",
+    "voiceSeat": "voiceSeat_OPqq5M",
+    "voiceSeatDesk": "voiceSeatDesk_OPqq5M",
+    "voiceSeatSofaLeft": "voiceSeatSofaLeft_OPqq5M",
+    "voiceSeatSofaRight": "voiceSeatSofaRight_OPqq5M",
+    "voiceSeatChair": "voiceSeatChair_OPqq5M",
+    "voiceSeatOttoman": "voiceSeatOttoman_OPqq5M",
+    "voiceAvatar": "voiceAvatar_OPqq5M",
+    "voiceAvatarSpeaking": "voiceAvatarSpeaking_OPqq5M",
+    "overlayScene": "overlayScene_OPqq5M",
+    "overlayBg": "overlayBg_OPqq5M",
+    "overlayScrim": "overlayScrim_OPqq5M",
+    "overlayHudCard": "overlayHudCard_OPqq5M",
+    "personalBody": "personalBody_OPqq5M",
+    "streakDots": "streakDots_OPqq5M",
+    "streakDot": "streakDot_OPqq5M",
+    "streakDotDone": "streakDotDone_OPqq5M",
+    "checklist": "checklist_OPqq5M",
+    "checkRow": "checkRow_OPqq5M",
+    "checkboxChecked": "checkboxChecked_OPqq5M",
+    "checkboxEmpty": "checkboxEmpty_OPqq5M",
+    "details": "details_OPqq5M",
+    "bullets": "bullets_OPqq5M",
+    "bullet": "bullet_OPqq5M",
+    "bulletIcon": "bulletIcon_OPqq5M"
+  },
   "293686": {
     "wrapper": "wrapper_Lh6jXA",
     "content": "content_Lh6jXA",
@@ -12988,8 +13056,10 @@
     "scroller": "scroller_aUm9qh",
     "content": "content_aUm9qh",
     "header": "header_aUm9qh",
+    "brand": "brand_aUm9qh",
     "title": "title_aUm9qh",
-    "description": "description_aUm9qh description_08xPzs"
+    "titleHighlight": "titleHighlight_aUm9qh",
+    "description": "description_aUm9qh"
   },
   "430815": {
     "wrapper": "wrapper_RcIw1d",
@@ -21953,7 +22023,8 @@
     "actions": "actions_KUyZhJ",
     "pill": "pill_KUyZhJ",
     "barSolid": "barSolid_KUyZhJ",
-    "iconGroup": "iconGroup_KUyZhJ"
+    "iconGroup": "iconGroup_KUyZhJ",
+    "divider": "divider_KUyZhJ"
   },
   "705843": {
     "guildIconImage": "guildIconImage_sX5_6T",
@@ -26904,10 +26975,7 @@
     "buttonSolid": "buttonSolid_voyE7A",
     "avatarWrap": "avatarWrap_voyE7A",
     "dot": "dot_voyE7A",
-    "dotPulse": "dotPulse_voyE7A",
-    "label": "label_voyE7A",
-    "verb": "verb_voyE7A",
-    "summary": "summary_voyE7A"
+    "dotPulse": "dotPulse_voyE7A"
   },
   "870961": {
     "suggestedGames": "suggestedGames_pjlCBO"
