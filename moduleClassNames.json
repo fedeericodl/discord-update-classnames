@@ -5890,7 +5890,8 @@
     "addIcon": "addIcon_4qBORC",
     "toolbarStart": "toolbarStart_4qBORC",
     "toolbarEnd": "toolbarEnd_4qBORC",
-    "attachments": "attachments_4qBORC"
+    "attachments": "attachments_4qBORC",
+    "archiveHint": "archiveHint_4qBORC"
   },
   "200791": {
     "fullWidthGraphicHeaderForManaModal": "fullWidthGraphicHeaderForManaModal_39Mv7M"
@@ -10090,6 +10091,7 @@
     "pill": "pill_SkDWjH",
     "interactive": "interactive_SkDWjH",
     "open": "open_SkDWjH",
+    "unselected": "unselected_SkDWjH",
     "icon": "icon_SkDWjH",
     "triggerPersonalIcon": "triggerPersonalIcon_SkDWjH",
     "chevron": "chevron_SkDWjH",
