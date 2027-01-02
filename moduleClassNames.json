@@ -113,9 +113,8 @@
     "newProject": "newProject__xoAVS",
     "navRowSelected": "navRowSelected__xoAVS",
     "navIcon": "navIcon__xoAVS",
-    "section": "section__xoAVS",
+    "sections": "sections__xoAVS",
     "divider": "divider__xoAVS",
-    "serverIcon": "serverIcon__xoAVS",
     "showMore": "showMore__xoAVS",
     "listEmpty": "listEmpty__xoAVS"
   },
@@ -4154,6 +4153,11 @@
     "headerLabel": "headerLabel_kSdzCr",
     "headerCollapseIcon": "headerCollapseIcon_kSdzCr",
     "headerCollapseIconCollapsed": "headerCollapseIconCollapsed_kSdzCr"
+  },
+  "146619": {
+    "sections": "sections_junHV-",
+    "icon": "icon_junHV-",
+    "iconSlot": "iconSlot_junHV-"
   },
   "146630": {
     "mentionsBadge": "mentionsBadge_iclnS3 iconBase_iclnS3"
@@ -21807,6 +21811,7 @@
     "closing": "closing_55he1P",
     "header": "header_55he1P",
     "title": "title_55he1P",
+    "titleIcon": "titleIcon_55he1P",
     "search": "search_55he1P",
     "listContainer": "listContainer_55he1P",
     "list": "list_55he1P",
@@ -22095,8 +22100,7 @@
     "actions": "actions_KUyZhJ",
     "pill": "pill_KUyZhJ",
     "barSolid": "barSolid_KUyZhJ",
-    "iconGroup": "iconGroup_KUyZhJ",
-    "divider": "divider_KUyZhJ"
+    "iconGroup": "iconGroup_KUyZhJ"
   },
   "705843": {
     "guildIconImage": "guildIconImage_sX5_6T",
@@ -27053,8 +27057,7 @@
     "buttonSelected": "buttonSelected_voyE7A",
     "buttonSolid": "buttonSolid_voyE7A",
     "avatarWrap": "avatarWrap_voyE7A",
-    "dot": "dot_voyE7A",
-    "dotPulse": "dotPulse_voyE7A"
+    "avatarPulse": "avatarPulse_voyE7A"
   },
   "870961": {
     "suggestedGames": "suggestedGames_pjlCBO"
@@ -27867,9 +27870,6 @@
   "891743": {
     "sections": "sections_kSeRZA",
     "lightTheme": "lightTheme_kSeRZA",
-    "icon": "icon_kSeRZA",
-    "iconSlot": "iconSlot_kSeRZA",
-    "subsection": "subsection_kSeRZA",
     "searchEmpty": "searchEmpty_kSeRZA"
   },
   "891927": {
